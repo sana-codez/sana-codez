@@ -2,9 +2,9 @@
 
 ### 💻 Computer Science Student | Aspiring AI Engineer
 
-I’m passionate about technology, problem-solving, and building things that make a difference.
+I'm passionate about technology, problem-solving, and building practical solutions through code.
 
-Currently exploring the world of software development and Artificial Intelligence, one project at a time.
+Currently exploring Software Development, Artificial Intelligence, and Machine Learning while continuously improving my programming skills through hands-on projects.
 
 ---
 
@@ -34,13 +34,35 @@ Currently exploring the world of software development and Artificial Intelligenc
 
 ### 🚀 Featured Projects
 
-**🔐 Authenticated File Encryption System**
+## 🔐 Authenticated File Encryption System
 
-A Python-based application for secure file encryption and decryption using AES-256-GCM, PBKDF2, and SHA-256.
+A Python-based file encryption and decryption application featuring:
 
-**🎬 Theater Management System**
+AES-256-GCM authenticated encryption
 
-A web-based movie theater management and ticket booking application built using PHP, MySQL, HTML, CSS, and JavaScript.
+PBKDF2 password-based key derivation
+
+SHA-256 integrity verification
+
+Graphical user interface
+
+## 💰 RupeeLens
+
+A full-stack personal finance and expense management application built using:
+
+PHP and MySQL
+
+HTML, CSS, and JavaScript
+
+Expense tracking and financial reporting
+
+## 📊 Student Performance Analytics System
+
+A Python and NumPy-based application for managing and analyzing student performance data.
+
+## 🎬 Theater Management System
+
+A web-based theater management and movie ticket booking application built using PHP, MySQL, HTML, CSS, and JavaScript.
 
 ### 🎯 Currently Working On
 
